@@ -77,7 +77,10 @@
 				const positionDiv = Array.from(field.children).find(
 					(child) => child.getAttribute('slot') === 'after',
 				) as HTMLDivElement;
-				const position = Number.parseInt(positionDiv?.textContent?.trim() || '0', 10);
+				const position = Number.parseInt(
+					positionDiv?.textContent?.trim() || '0',
+					10,
+				);
 
 				if (input && position > 0) {
 					input.value = password[position - 1];
